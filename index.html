@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Happy Birthday Meenu! A special birthday wish just for you.">
+  <title>🎂 Happy Birthday Meenu! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Floating Hearts & Stars -->
+  <div id="floating-elements" aria-hidden="true"></div>
+
+  <!-- Main Content -->
+  <main class="main-container">
+
+    <!-- Intro Screen -->
+    <section id="intro-screen" class="intro-screen">
+      <div class="intro-content">
+        <div class="sparkle-wrapper">
+          <span class="sparkle s1">✦</span>
+          <span class="sparkle s2">✧</span>
+          <span class="sparkle s3">✦</span>
+          <span class="sparkle s4">✧</span>
+        </div>
+        <div class="cake-emoji">🎂</div>
+        <h1 class="intro-title">It's Someone's<br><span class="highlight">Special Day!</span></h1>
+        <p class="intro-sub">Tap to unwrap the surprise</p>
+        <button id="open-btn" class="open-btn" aria-label="Open birthday card">
+          <span class="btn-text">Open 🎁</span>
+          <span class="btn-glow"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Birthday Card -->
+    <section id="card-section" class="card-section hidden">
+      <div class="card-container">
+        <div id="birthday-card" class="birthday-card">
+          <!-- Card Front -->
+          <div class="card-face card-front">
+            <div class="card-decoration top-left">✿</div>
+            <div class="card-decoration top-right">✿</div>
+            <div class="card-decoration bottom-left">❀</div>
+            <div class="card-decoration bottom-right">❀</div>
+            <div class="front-content">
+              <div class="balloon-cluster">
+                <span class="balloon b1">🎈</span>
+                <span class="balloon b2">🎈</span>
+                <span class="balloon b3">🎈</span>
+              </div>
+              <h2 class="card-title">Happy Birthday</h2>
+              <p class="card-name">Meenu</p>
+              <div class="card-stars">
+                <span>⭐</span><span>🌟</span><span>⭐</span>
+              </div>
+              <p class="tap-hint">Click to open ✉️</p>
+            </div>
+          </div>
+          <!-- Card Inside -->
+          <div class="card-face card-back">
+            <div class="inner-glow"></div>
+            <div class="back-content">
+              <p class="wish-label">~ A Special Wish ~</p>
+              <h2 class="wish-name">Dear Meenu,</h2>
+              <p class="wish-text">
+                Wishing you a day filled with love, laughter, and all the happiness
+                your heart can hold. May this year bring you closer to your dreams
+                and fill your life with beautiful moments. 💖
+              </p>
+              <div class="wish-divider">
+                <span>🎂</span>
+                <span class="divider-line"></span>
+                <span>🎂</span>
+              </div>
+              <p class="wish-footer">
+                Have the most amazing birthday! 🥳🎉
+              </p>
+              <p class="wish-signature">— With all my love ❤️</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Age Counter / Fun Section -->
+      <div id="extras" class="extras hidden">
+        <div class="fun-facts">
+          <div id="party-btn" class="fact-card" role="button" tabindex="0">
+            <span class="fact-icon">🎉</span>
+            <span class="fact-text">Party Mode: OFF</span>
+          </div>
+          <div id="cake-btn" class="fact-card" role="button" tabindex="0">
+            <span class="fact-icon">🎂</span>
+            <span class="fact-text">Celebrate! 🎊</span>
+          </div>
+          <div id="love-btn" class="fact-card" role="button" tabindex="0">
+            <span class="fact-icon">💝</span>
+            <span class="fact-text">Send Love 💕</span>
+          </div>
+        </div>
+        <button id="fireworks-btn" class="fireworks-btn">
+          🎆 Launch Fireworks! 🎆
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Disco Overlay -->
+  <div id="disco-overlay" class="disco-overlay" aria-hidden="true"></div>
+
+  <!-- Fireworks Canvas -->
+  <canvas id="fireworks-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
